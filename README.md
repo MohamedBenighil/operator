@@ -15,3 +15,8 @@ api/v1/guestbook_types.go # define the API
 # create controller: y 
 internal/controller/guestbook_controller.go # implement the reconciliation
 ```
+
+# make manifests
+```
+make manifests
+```
