@@ -41,3 +41,26 @@ kubectl apply -k config/samples/
 kubectl get guestbooks.webapp.my.domain guestbook-sample -o yaml
 
 ```
+
+
+# package controller and deploy it as container
+```
+# deploy the controller as container instead of "make run" as above
+
+docker login
+
+make docker-build docker-push IMG=fahem19/controller:v0.1.0
+
+make deploy IMG=fahem19/controller:v0.1.0
+```
+
+
+# Uninstall CRDs
+```
+make uninstall 
+```
+
+# Undeploy controller
+```
+make undeploy
+```
